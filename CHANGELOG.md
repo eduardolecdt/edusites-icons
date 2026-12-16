@@ -4,6 +4,15 @@ Todas as mudanças relevantes deste projeto são documentadas aqui.
 O formato segue o [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/)
 e o projeto adere ao [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
+## [1.13.0] - 2026-12-16
+
+### Adicionado
+- **Conjunto `pagzero2` com 145 ícones `pz2-`** (identidade PagZero 2.0): ícones de traço
+  (`stroke="currentColor"`, 1.75), cantos arredondados, para colorir com `color`. Cobre
+  interface, navegação, finanças, vendas, área de membros, conteúdo e atendimento.
+- `pz2-x-circulo` (erro) junto de `pz2-check-circulo`, `pz2-atencao` e `pz2-atualizar`
+  para os alertas de status.
+
 ## [1.12.0] - 2026-10-18
 
 ### Corrigido

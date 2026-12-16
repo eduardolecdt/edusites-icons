@@ -1,0 +1,1 @@
+export default `<svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M19.5 9A8 8 0 0 0 5 7.5"/><path d="M4.5 15A8 8 0 0 0 19 16.5"/><path d="M4.5 3.5v4h4"/><path d="M19.5 20.5v-4h-4"/></svg>`
