@@ -1,0 +1,1 @@
+export default `<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><path d="M8 36H22V22H8ZM50 50V36H36V50ZM78 57V64H92V50H78V43H64V50H50V64H64V57ZM36 78V64H22V78Z"/></svg>`
